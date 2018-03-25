@@ -22,6 +22,6 @@
 
 * DayZ Mod: [**SilverWolf347/Lilith Sanders**](https://steamcommunity.com/id/SilverWolf347)
 
-* Plugin: [**ChubbyQuokka**](https://steamcommunity.com/id/SilverWolf347)
+* Plugin: [**ChubbyQuokka**](https://steamcommunity.com/id/Graybad1)
 
 * 2D Art: [**Husky**](https://steamcommunity.com/profiles/76561198168995894)
