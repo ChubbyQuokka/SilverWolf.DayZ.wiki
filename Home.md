@@ -20,8 +20,8 @@
 
 ### Authors:
 
-* DayZ Mod: [**SilverWolf347/Lilith Sanders**](https://steamcommunity.com/id/SilverWolf347)
+* [**SilverWolf347/Lilith Sanders**](https://steamcommunity.com/id/SilverWolf347) (Project Lead)
 
-* Plugin: [**ChubbyQuokka**](https://steamcommunity.com/id/Graybad1)
+* [**ChubbyQuokka**](https://steamcommunity.com/id/Graybad1) (Plugins)
 
-* 2D Art: [**Husky**](https://steamcommunity.com/profiles/76561198168995894)
+* [**Husky**](https://steamcommunity.com/profiles/76561198168995894) (2D Art)
