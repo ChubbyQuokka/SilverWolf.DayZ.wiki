@@ -1,3 +1,3 @@
-Welcome to the SilverWolf.DayZ wiki!
+### Welcome to the SilverWolf.DayZ wiki!
 
 WIP
