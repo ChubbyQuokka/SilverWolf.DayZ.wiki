@@ -20,7 +20,7 @@
 
 ### Authors:
 
-* Entire Mod: [**SilverWolf347/Lilith Sanders**](https://steamcommunity.com/id/SilverWolf347)
+* DayZ Mod: [**SilverWolf347/Lilith Sanders**](https://steamcommunity.com/id/SilverWolf347)
 
 * Plugin: [**ChubbyQuokka**](https://steamcommunity.com/id/SilverWolf347)
 
