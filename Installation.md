@@ -8,7 +8,7 @@ For information on its setup and installation, visit the [Official Setup Page](h
 
 ### Step 2: Installing the plugin.
 
-When you download any version of the plugin past v1.1, you will receive a `.zip` containing quite a bit of `.dll`s.
+When you download any version of the plugin past `v1.1`, you will receive a `.zip` containing quite a bit of `.dll`s.
 
 The file at the root of the `.zip`, named `SilverWolf.DayZ.dll` belongs in the `Plugins/` folder in your Rocket Server directory.
 
