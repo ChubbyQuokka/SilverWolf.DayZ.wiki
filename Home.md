@@ -22,6 +22,6 @@
 
 * [**SilverWolf347/Lilith Sanders**](https://steamcommunity.com/id/SilverWolf347) (Project Lead and Models)
 
-* [**ChubbyQuokka**](https://steamcommunity.com/id/Graybad1) (Plugins)
+* [**ChubbyQuokka**](https://steamcommunity.com/id/Graybad1) (This Sexy Plugin)
 
 * [**Husky**](https://steamcommunity.com/profiles/76561198168995894) (2D Art)
