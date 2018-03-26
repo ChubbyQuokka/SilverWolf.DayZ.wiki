@@ -1,6 +1,6 @@
 ## Setting up a server using SilverWolf.DayZ!
 
-### Step 1: Setting up a MySQL database!
+### Step 1: Setting up a MySQL database.
 
 MySQL is a Relational Database Management System using the Structured Query Language.
 
