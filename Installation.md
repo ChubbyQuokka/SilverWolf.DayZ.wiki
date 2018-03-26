@@ -41,7 +41,7 @@ Inside the configuration file, you'll find a section like this:
 </DatabaseSettings>
 ```
 
-Change all the settings in here to match the style of you MySQL database.
+Change all the settings in here to match the style of your MySQL database.
 
 I would recommend to keep the `TableName` the same unless you are running multiple servers using this plugin.
 
