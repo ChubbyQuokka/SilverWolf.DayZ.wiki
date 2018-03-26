@@ -18,9 +18,9 @@
 
 * [**Spawning/Death**](https://github.com/ChubbyQuokka/SilverWolf.DayZ/wiki/Spawning-and-Death)
 
-### Authors:
+### Developers:
 
-* [**SilverWolf347/Lilith Sanders**](https://steamcommunity.com/id/SilverWolf347) (Project Lead)
+* [**SilverWolf347/Lilith Sanders**](https://steamcommunity.com/id/SilverWolf347) (Project Lead and Models)
 
 * [**ChubbyQuokka**](https://steamcommunity.com/id/Graybad1) (Plugins)
 
